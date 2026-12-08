@@ -27,7 +27,7 @@ const Homepage = () => {
             y: [0, 30, 0],
           }}
           transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
-          className="absolute -top-[15%] -left-[10%] h-[min(70vw,720px)] w-[min(70vw,720px)] rounded-full bg-cyan-600/10 blur-[120px]"
+          className="absolute -top-[15%] -left-[10%] h-[min(70vw,720px)] w-[min(70vw,720px)] glow-cyan-10"
         />
         <motion.div
           animate={{
@@ -37,7 +37,7 @@ const Homepage = () => {
             y: [0, -40, 0],
           }}
           transition={{ duration: 25, repeat: Infinity, ease: "linear" }}
-          className="absolute -right-[12%] -bottom-[20%] h-[min(75vw,820px)] w-[min(75vw,820px)] rounded-full bg-blue-600/10 blur-[150px]"
+          className="absolute -right-[12%] -bottom-[20%] h-[min(75vw,820px)] w-[min(75vw,820px)] glow-blue-10"
         />
 
         {/* 3D Floating Shapes */}
@@ -69,10 +69,13 @@ const Homepage = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.3 }}
-            className="mb-8 text-5xl font-black leading-[0.9] tracking-tighter text-white sm:text-6xl lg:text-8xl xl:text-[7.5rem]"
+            className="font-game mb-8 text-[2.75rem] font-black uppercase leading-[1.05] tracking-normal text-white sm:text-5xl lg:text-6xl xl:text-[5.25rem]"
           >
             AI <br />
-            <span className="text-blue-600">Driven.</span> <br />
+            <span className="text-blue-500 [text-shadow:0_0_24px_rgba(59,130,246,0.65)]">
+              Driven.
+            </span>{" "}
+            <br />
             Code <br />
             <span className="text-white/40">Refined.</span>
           </motion.h1>
@@ -80,7 +83,7 @@ const Homepage = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.4 }}
-            className="mx-auto mb-12 max-w-lg text-lg leading-relaxed text-white/70 lg:mx-0 lg:text-xl xl:text-2xl"
+            className="font-game-body mx-auto mb-12 max-w-lg text-xl font-medium leading-relaxed text-white/75 lg:mx-0 lg:text-2xl"
           >
             I architect high-performance digital solutions that blend
             AI-assisted engineering with human-centric design, shipping products
@@ -93,7 +96,11 @@ const Homepage = () => {
             transition={{ delay: 0.5 }}
             className="flex flex-col sm:flex-row gap-6 justify-center lg:justify-start"
           >
-            <Button onClick={handleClick} size="lg" className="px-12 py-4">
+            <Button
+              onClick={handleClick}
+              size="lg"
+              className="px-12 py-4 font-bold tracking-[0.15em]"
+            >
               Start a Project{" "}
               <span className="ml-3">
                 <ArrowRight />
@@ -103,7 +110,7 @@ const Homepage = () => {
               href="/#projects"
               variant="outline"
               size="lg"
-              className="px-12 py-4"
+              className="px-12 py-4 font-bold tracking-[0.15em]"
             >
               View Work
             </Button>
@@ -149,7 +156,7 @@ const Homepage = () => {
           </motion.div>
 
           {/* 3D Secondary Glow */}
-          <div className="absolute bottom-0 left-1/2 -z-10 h-1/2 w-[120%] -translate-x-1/2 animate-pulse rounded-full bg-blue-600/10 blur-[100px]" />
+          <div className="absolute bottom-0 left-1/2 -z-10 h-1/2 w-[120%] -translate-x-1/2 animate-pulse glow-blue-10" />
         </motion.div>
       </div>
     </section>

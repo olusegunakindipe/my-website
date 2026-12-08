@@ -5,9 +5,12 @@
 
 @config "../../tailwind.config.ts";
 
-@theme {
-  --font-sans: var(--font-inter);
-  --font-heading: var(--font-outfit);
+/* inline: next/font defines these vars on <body>, not :root */
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-outfit), ui-sans-serif, system-ui, sans-serif;
+  --font-game: var(--font-orbitron), sans-serif;
+  --font-game-body: var(--font-rajdhani), sans-serif;
 }
 
 html {
@@ -20,7 +23,7 @@ html {
 }
 
 body {
-  font-family: var(--font-sans);
+  font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
   background: var(--background);
   color: var(--foreground);
   overflow-x: hidden;
@@ -116,6 +119,49 @@ button,
   }
   .animate-spin-slow {
     animation: spin 8s linear infinite;
+  }
+  /*
+   * Soft ambient glows. Radial gradients instead of filter: blur(), which
+   * forced a full repaint every frame on the animated background blobs.
+   */
+  .glow-cyan-10 {
+    background: radial-gradient(
+      circle closest-side,
+      rgb(8 145 178 / 0.3),
+      rgb(8 145 178 / 0.11) 55%,
+      transparent
+    );
+  }
+  .glow-cyan-5 {
+    background: radial-gradient(
+      circle closest-side,
+      rgb(8 145 178 / 0.15),
+      rgb(8 145 178 / 0.055) 55%,
+      transparent
+    );
+  }
+  .glow-blue-10 {
+    background: radial-gradient(
+      circle closest-side,
+      rgb(37 99 235 / 0.26),
+      rgb(37 99 235 / 0.09) 55%,
+      transparent
+    );
+  }
+  .glow-blue-5 {
+    background: radial-gradient(
+      circle closest-side,
+      rgb(37 99 235 / 0.13),
+      rgb(37 99 235 / 0.045) 55%,
+      transparent
+    );
+  }
+  .no-scrollbar {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
   }
 }
 

@@ -50,7 +50,7 @@ export default function PostCard({ article }: Props) {
           <span className="text-white/25">·</span>
           <span>{readingLabel(article.estimatedReadingTime)}</span>
         </div>
-        <h3 className="font-heading text-xl font-bold leading-snug tracking-tight text-white transition-colors group-hover:text-blue-300 sm:text-2xl">
+        <h3 className="font-game-body text-2xl font-bold leading-snug tracking-wide text-white transition-colors group-hover:text-blue-300 sm:text-[1.75rem]">
           {article.title}
         </h3>
         <p className="mt-3 flex-1 text-sm leading-relaxed text-white/65 sm:text-base line-clamp-3">

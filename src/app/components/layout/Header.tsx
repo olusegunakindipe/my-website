@@ -108,13 +108,13 @@ export default function Header() {
             className="flex items-center gap-4 group cursor-pointer relative z-10 transition-transform active:scale-95"
           >
             <div className="flex flex-col gap-0">
-              <span className="text-white font-black text-2xl lg:text-3xl leading-none tracking-tighter group-hover:text-blue-500 transition-colors">
+              <span className="font-game whitespace-nowrap text-white font-black text-xl lg:text-2xl leading-none tracking-tight group-hover:text-blue-500 transition-colors">
                 Segun <span className="text-blue-600">Akindipe.</span>
               </span>
               <div className="flex items-center gap-2 mt-1">
                 <div className="w-1.5 h-1.5 rounded-full bg-blue-500 shadow-[0_0_8px_#3b82f6]" />
-                <span className="text-white/55 text-[9px] font-black uppercase tracking-[0.4em] leading-none">
-                  Software Engineer
+                <span className="font-game-body text-white/55 text-[10px] font-bold uppercase tracking-[0.4em] leading-none">
+                  Full Stack Engineer
                 </span>
               </div>
             </div>
@@ -127,7 +127,7 @@ export default function Header() {
                 key={item.id}
                 href={`/#${item.id}`}
                 className={`
-                  px-6 py-2.5 rounded-xl text-xs font-black uppercase tracking-[0.15em] transition-all duration-300 cursor-pointer
+                  font-game-body whitespace-nowrap px-3 xl:px-5 py-2.5 rounded-xl text-[13px] xl:text-sm font-bold uppercase tracking-[0.12em] xl:tracking-[0.18em] transition-all duration-300 cursor-pointer
                   ${
                     isItemActive(item)
                       ? "text-white bg-blue-600 shadow-[0_0_20px_rgba(37,99,235,0.4)]"

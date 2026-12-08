@@ -20,7 +20,27 @@ export function personJsonLd() {
     name: siteConfig.author.name,
     url: siteConfig.url,
     sameAs: siteConfig.author.sameAs,
-    jobTitle: "Software Engineer",
+    alternateName: "Olusegun Francis Akindipe",
+    jobTitle: "Full Stack Engineer",
+    worksFor: { "@type": "Organization", name: "Keystone Education Group" },
+    homeLocation: { "@type": "Country", name: "United Kingdom" },
+    alumniOf: [
+      { "@type": "CollegeOrUniversity", name: "Xiamen University" },
+      { "@type": "CollegeOrUniversity", name: "University of Ibadan" },
+    ],
+    knowsAbout: [
+      "React",
+      "Next.js",
+      "TypeScript",
+      "Node.js",
+      "Python",
+      "FastAPI",
+      "AWS",
+      "OAuth 2.0",
+      "OpenID Connect",
+      "Sanity CMS",
+      "Core Web Vitals",
+    ],
   };
 }
 

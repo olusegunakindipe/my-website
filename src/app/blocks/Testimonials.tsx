@@ -2,6 +2,7 @@
 import { motion } from "framer-motion";
 import { testimonials } from "../data";
 import Image from "next/image";
+import { REVEAL_VIEWPORT } from "@/lib/motion";
 
 const Testimonials = () => {
   return (
@@ -10,24 +11,24 @@ const Testimonials = () => {
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
+          viewport={REVEAL_VIEWPORT}
           className="text-center mb-20"
         >
-          <h2 className="text-blue-400 font-medium mb-4 uppercase tracking-widest text-sm">
+          <h2 className="font-game-body text-blue-400 font-semibold mb-4 uppercase tracking-[0.3em] text-sm">
             Kind Words
           </h2>
-          <h3 className="text-4xl lg:text-5xl font-bold text-white mb-6">
+          <h3 className="font-game text-3xl lg:text-[2.75rem] font-black uppercase leading-tight text-white mb-6">
             Praise from Clients
           </h3>
         </motion.div>
 
-        <div className="grid md:grid-cols-3 gap-8">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
           {testimonials.map((testimonial, index) => (
             <motion.div
               key={index}
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
+              viewport={REVEAL_VIEWPORT}
               transition={{ delay: index * 0.1 }}
               className="glass-dark p-8 rounded-3xl border border-white/5 relative flex flex-col h-full"
             >
@@ -49,7 +50,7 @@ const Testimonials = () => {
                   />
                 </div>
                 <div>
-                  <h4 className="text-white font-bold text-sm tracking-tight">
+                  <h4 className="font-game-body text-white font-bold text-base tracking-wide">
                     {testimonial.name}
                   </h4>
                   <p className="text-white/55 text-xs">{testimonial.company}</p>

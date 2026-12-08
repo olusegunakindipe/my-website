@@ -1,6 +1,7 @@
 "use client";
 import { motion } from "framer-motion";
 import { detailItems } from "../data";
+import { REVEAL_VIEWPORT } from "@/lib/motion";
 
 const Services = () => {
   return (
@@ -13,13 +14,13 @@ const Services = () => {
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
+            viewport={REVEAL_VIEWPORT}
             className="w-full lg:w-1/3"
           >
-            <h2 className="text-blue-400 font-medium mb-4 uppercase tracking-widest text-sm">
+            <h2 className="font-game-body text-blue-400 font-semibold mb-4 uppercase tracking-[0.3em] text-sm">
               Expertise
             </h2>
-            <h3 className="text-4xl lg:text-6xl font-bold text-white mb-6">
+            <h3 className="font-game text-3xl lg:text-5xl font-black uppercase leading-tight text-white mb-6">
               Intelligent <br />
               Digital Solutions
             </h3>
@@ -36,7 +37,7 @@ const Services = () => {
                 key={index}
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
+                viewport={REVEAL_VIEWPORT}
                 transition={{ delay: index * 0.1 }}
                 whileHover={{
                   y: -8,
@@ -51,7 +52,7 @@ const Services = () => {
                 <div className="w-16 h-16 rounded-2xl bg-blue-500/10 flex items-center justify-center mb-8 group-hover:bg-blue-500/20 transition-all duration-500 group-hover:rotate-6">
                   <div className="text-blue-400 scale-[1.5]">{item.icon}</div>
                 </div>
-                <h4 className="text-2xl font-bold text-white mb-4 tracking-tight">
+                <h4 className="font-game-body text-[1.65rem] font-bold uppercase leading-tight text-white mb-4 tracking-wide">
                   {item.heading}
                 </h4>
                 <p className="text-white/70 leading-relaxed">

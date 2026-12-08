@@ -50,7 +50,9 @@ const Detail = ({
         {icon}
       </div>
       <div className="flex flex-col">
-        <h5 className="mb-1 font-bold uppercase font-marcellus">{heading}</h5>
+        <h5 className="mb-1 font-game-body font-bold uppercase tracking-wide">
+          {heading}
+        </h5>
         <p className="text-sm leading-6">{description}</p>
         {listItems && (
           <ul className="list-disc pl-5 mt-2 text-sm text-gray-500">

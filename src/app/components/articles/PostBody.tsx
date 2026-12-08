@@ -12,17 +12,17 @@ import { getYouTubeId } from "./article-utils";
 const components: PortableTextComponents = {
   block: {
     h2: ({ children }) => (
-      <h2 className="font-heading text-3xl lg:text-4xl font-bold text-white mt-14 mb-5 tracking-tight scroll-mt-28">
+      <h2 className="font-game-body text-[2rem] lg:text-[2.5rem] font-bold text-white mt-14 mb-5 tracking-wide leading-tight scroll-mt-28">
         {children}
       </h2>
     ),
     h3: ({ children }) => (
-      <h3 className="font-heading text-2xl lg:text-3xl font-bold text-white mt-10 mb-4 tracking-tight scroll-mt-28">
+      <h3 className="font-game-body text-[1.65rem] lg:text-[2rem] font-bold text-white mt-10 mb-4 tracking-wide leading-tight scroll-mt-28">
         {children}
       </h3>
     ),
     h4: ({ children }) => (
-      <h4 className="font-heading text-xl lg:text-2xl font-semibold text-white mt-8 mb-3 tracking-tight scroll-mt-28">
+      <h4 className="font-game-body text-[1.4rem] lg:text-[1.65rem] font-bold text-white mt-8 mb-3 tracking-wide scroll-mt-28">
         {children}
       </h4>
     ),

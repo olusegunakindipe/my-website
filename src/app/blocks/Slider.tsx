@@ -10,6 +10,9 @@ const techStack = [
   { name: "NodeJS", src: "/assets/icons/svgs/nodedotjs.svg" },
   { name: "GraphQL", src: "/assets/icons/svgs/graphql.svg" },
   { name: "Typescript", src: "/assets/icons/svgs/typescript.svg" },
+  { name: "Python", src: "", color: "#FFD43B", isText: true },
+  { name: "AWS", src: "", color: "#FF9900", isText: true },
+  { name: "Sanity", src: "", color: "#F36458", isText: true },
   { name: "PHP", src: "/assets/icons/svgs/php.svg" },
   { name: "Docker", src: "/assets/icons/svgs/docker.svg" },
 ];
@@ -53,7 +56,7 @@ const Slider = () => {
                 />
               )}
             </div>
-            <span className="text-white text-xl font-bold tracking-tighter uppercase font-heading">
+            <span className="font-game-body text-white text-2xl font-bold tracking-[0.12em] uppercase">
               {tech.name}
             </span>
           </div>

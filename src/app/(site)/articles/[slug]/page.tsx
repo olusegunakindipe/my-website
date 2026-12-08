@@ -171,8 +171,8 @@ export default async function ArticlePage({ params }: PageProps) {
       <JsonLd data={breadcrumbJsonLd} />
 
       <div className="pointer-events-none absolute inset-0 z-0 overflow-hidden">
-        <div className="absolute -top-40 right-0 h-[520px] w-[520px] rounded-full bg-cyan-500/10 blur-[150px]" />
-        <div className="absolute top-1/3 -left-24 h-[420px] w-[420px] rounded-full bg-blue-600/10 blur-[130px]" />
+        <div className="absolute -top-40 right-0 h-[520px] w-[520px] glow-cyan-10" />
+        <div className="absolute top-1/3 -left-24 h-[420px] w-[420px] glow-blue-10" />
       </div>
 
       <div className="relative z-10">
@@ -231,7 +231,7 @@ export default async function ArticlePage({ params }: PageProps) {
               size="md"
               className="mb-5"
             />
-            <h1 className="font-heading text-4xl font-black tracking-tight text-white leading-[1.08] sm:text-5xl lg:text-[3.25rem]">
+            <h1 className="font-game-body text-4xl font-bold tracking-wide text-white leading-[1.05] sm:text-5xl lg:text-6xl">
               {article.title}
             </h1>
             <p className="mt-5 text-lg leading-relaxed text-white/70 lg:text-xl">
@@ -254,7 +254,7 @@ export default async function ArticlePage({ params }: PageProps) {
         </div>
 
         <div className="mt-16 rounded-[1.75rem] border border-white/10 bg-gradient-to-br from-blue-600/15 via-transparent to-cyan-500/10 p-8 lg:p-10">
-          <h2 className="font-heading text-2xl font-bold text-white tracking-tight">
+          <h2 className="font-game-body text-[1.75rem] font-bold text-white tracking-wide">
             Enjoyed this piece?
           </h2>
           <p className="mt-3 max-w-xl text-white/70 leading-relaxed">
@@ -279,7 +279,7 @@ export default async function ArticlePage({ params }: PageProps) {
 
         {related.length > 0 ? (
           <aside className="mt-20">
-            <h2 className="mb-3 font-heading text-2xl font-bold tracking-tight text-white">
+            <h2 className="mb-3 font-game-body text-[1.75rem] font-bold tracking-wide text-white">
               Related articles
             </h2>
             <p className="mb-8 text-sm text-white/50">
@@ -296,7 +296,7 @@ export default async function ArticlePage({ params }: PageProps) {
                       <p className="text-xs uppercase tracking-[0.18em] text-blue-400">
                         {formatPostDate(item.publishedAt)}
                       </p>
-                      <h3 className="mt-2 font-heading text-lg font-bold text-white group-hover:text-blue-300 transition-colors">
+                      <h3 className="mt-2 font-game-body text-xl font-bold text-white group-hover:text-blue-300 transition-colors">
                         {item.title}
                       </h3>
                       {item.categories?.length ? (
