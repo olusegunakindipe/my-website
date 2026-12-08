@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.0](https://github.com/olusegunakindipe/my-website/compare/v1.2.1...v1.3.0) (2026-12-08)
+
+
+### Features
+
+* add experience timeline, projects carousel and gaming fonts ([#25](https://github.com/olusegunakindipe/my-website/issues/25)) ([314a584](https://github.com/olusegunakindipe/my-website/commit/314a5846a744429e40bff8003628055d673516c8))
+
 ## [1.2.1](https://github.com/olusegunakindipe/my-website/compare/v1.2.0...v1.2.1) (2026-07-31)
 
 
