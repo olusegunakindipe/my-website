@@ -119,13 +119,13 @@ export const testimonials = [
     name: "Chiedu Emmanuella",
     company: "Chops Delight",
   },
-  // TODO: DRAFT, not yet approved by Oluwasola Omoju. Confirm wording with
-  // them before deploying, and swap imageSrc for their headshot once added.
+  // TODO: DRAFT wording, not yet approved by Oluwasola Omoju. Confirm with
+  // them before deploying.
   {
     quote: "A trusted technology partner for our research mission",
     description:
       "Olusegun brings clear thinking and sound technical judgment to everything we do online. His guidance has helped ISDRC present our research and policy work to stakeholders with confidence.",
-    imageSrc: "/assets/isdrc-logo.jpeg",
+    imageSrc: "/assets/oluwasola-omoju.jpeg",
     name: "Oluwasola Omoju",
     company: "Executive Director, ISDRC",
   },
