@@ -13,8 +13,8 @@ export default async function Articles() {
       className="relative overflow-hidden py-20 mesh-gradient"
     >
       <div className="pointer-events-none absolute inset-0 z-0 overflow-hidden">
-        <div className="absolute -top-32 -right-24 h-[420px] w-[420px] rounded-full bg-cyan-500/10 blur-[140px]" />
-        <div className="absolute bottom-0 -left-20 h-[360px] w-[360px] rounded-full bg-blue-600/10 blur-[120px]" />
+        <div className="absolute -top-32 -right-24 h-[420px] w-[420px] glow-cyan-10" />
+        <div className="absolute bottom-0 -left-20 h-[360px] w-[360px] glow-blue-10" />
       </div>
 
       <div className="relative z-10 mx-auto max-w-7xl px-6">
@@ -23,7 +23,7 @@ export default async function Articles() {
             <p className="mb-4 text-sm font-medium uppercase tracking-[0.28em] text-blue-400">
               Articles
             </p>
-            <h2 className="font-heading text-4xl font-bold tracking-tight text-white sm:text-5xl">
+            <h2 className="font-game text-3xl font-black uppercase leading-tight text-white sm:text-[2.75rem]">
               Latest from the build
             </h2>
             <p className="mt-4 text-lg leading-relaxed text-white/70">

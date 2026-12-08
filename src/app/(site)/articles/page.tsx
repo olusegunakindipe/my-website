@@ -114,8 +114,8 @@ export default async function ArticlesPage({ searchParams }: PageProps) {
     <section className="relative min-h-[70vh] overflow-hidden mesh-gradient pb-24 pt-10 lg:pt-16">
       <JsonLd data={articlesJsonLd} />
       <div className="pointer-events-none absolute inset-0 z-0 overflow-hidden">
-        <div className="absolute -top-40 -right-40 h-[520px] w-[520px] rounded-full bg-cyan-500/10 blur-[150px]" />
-        <div className="absolute bottom-0 -left-24 h-[420px] w-[420px] rounded-full bg-blue-600/10 blur-[130px]" />
+        <div className="absolute -top-40 -right-40 h-[520px] w-[520px] glow-cyan-10" />
+        <div className="absolute bottom-0 -left-24 h-[420px] w-[420px] glow-blue-10" />
       </div>
 
       <div className="relative z-10 mx-auto max-w-7xl px-6">
@@ -123,7 +123,7 @@ export default async function ArticlesPage({ searchParams }: PageProps) {
           <p className="mb-4 text-sm font-medium uppercase tracking-[0.28em] text-blue-400">
             Articles
           </p>
-          <h1 className="font-heading text-4xl font-black tracking-tight text-white sm:text-5xl lg:text-6xl">
+          <h1 className="font-game text-3xl font-black uppercase leading-tight text-white sm:text-4xl lg:text-5xl">
             Notes from the <span className="text-blue-500">build</span>
           </h1>
           <p className="mt-5 max-w-2xl text-lg leading-relaxed text-white/70 lg:text-xl">
@@ -164,7 +164,7 @@ export default async function ArticlesPage({ searchParams }: PageProps) {
         ) : (
           <>
             <div className="mb-6 flex items-end justify-between gap-4">
-              <h2 className="font-heading text-xl font-bold tracking-tight text-white sm:text-2xl">
+              <h2 className="font-game-body text-2xl font-bold tracking-wide text-white sm:text-[1.75rem]">
                 {q ? `Results for “${q}”` : "All articles"}
               </h2>
               <p className="text-sm uppercase tracking-[0.18em] text-white/40">

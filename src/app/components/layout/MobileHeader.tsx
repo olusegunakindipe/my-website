@@ -42,7 +42,7 @@ const MobileHeader = forwardRef<HTMLDivElement, IProps>(
             : "-translate-y-10 opacity-0 pointer-events-none"
         }`}
       >
-        <div className="flex flex-col items-center justify-center gap-6 text-white uppercase text-sm tracking-widest">
+        <div className="flex flex-col items-center justify-center gap-6 font-game-body text-white uppercase text-base tracking-[0.2em]">
           {navigation.map((item) => (
             <Link
               key={item.id}

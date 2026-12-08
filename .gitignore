@@ -8,7 +8,8 @@ dist/         # if you're using `tsc` or other tools
 
 # Local environment variables
 .env
-.env.*        # covers .env.local, .env.development, etc.
+# covers .env.local, .env.development, etc.
+.env.*
 !.env.example
 
 

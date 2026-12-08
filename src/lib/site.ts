@@ -1,8 +1,8 @@
 export const siteConfig = {
   name: "Segun Akindipe",
-  title: "Segun Akindipe | Software Engineer",
+  title: "Segun Akindipe | Full Stack Engineer",
   description:
-    "Portfolio and engineering articles of Segun Akindipe, Software Engineer and web consultant building AI-powered, scalable digital products.",
+    "Portfolio and engineering articles of Segun Akindipe, UK-based Full Stack Engineer with 6+ years building scalable, high-performance web apps with React, Next.js, TypeScript, Node.js, and Python on AWS and GCP.",
   url: (
     process.env.NEXT_PUBLIC_SITE_URL || "https://segunakindipe.com"
   ).replace(/\/$/, ""),

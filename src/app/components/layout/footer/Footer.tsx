@@ -5,6 +5,7 @@ import ContactForm from "../../form/ContactForm";
 import { Location } from "../../../../../public/assets/icons/Location";
 import { Mail } from "../../../../../public/assets/icons/Mail";
 import { Phone } from "../../../../../public/assets/icons/Phone";
+import { REVEAL_VIEWPORT } from "@/lib/motion";
 
 export default function Footer() {
   return (
@@ -22,7 +23,7 @@ export default function Footer() {
             y: [0, 40, 0],
           }}
           transition={{ duration: 22, repeat: Infinity, ease: "linear" }}
-          className="absolute -bottom-20 -left-20 w-[500px] h-[500px] bg-cyan-600/10 rounded-full blur-[150px]"
+          className="absolute -bottom-20 -left-20 w-[500px] h-[500px] glow-cyan-10"
         />
         <motion.div
           animate={{
@@ -32,7 +33,7 @@ export default function Footer() {
             y: [20, -30, 20],
           }}
           transition={{ duration: 28, repeat: Infinity, ease: "linear" }}
-          className="absolute top-0 right-0 w-[400px] h-[400px] bg-blue-600/5 rounded-full blur-[120px]"
+          className="absolute top-0 right-0 w-[400px] h-[400px] glow-blue-5"
         />
       </div>
 
@@ -41,13 +42,13 @@ export default function Footer() {
           <motion.div
             initial={{ opacity: 0, x: -30 }}
             whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
+            viewport={REVEAL_VIEWPORT}
             className="glass-dark p-10 rounded-[2.5rem] border border-white/5 shadow-2xl"
           >
-            <h2 className="text-blue-400 font-medium mb-4 uppercase tracking-widest text-sm">
+            <h2 className="font-game-body text-blue-400 font-semibold mb-4 uppercase tracking-[0.3em] text-sm">
               Contact
             </h2>
-            <h3 className="text-4xl font-bold text-white mb-6">
+            <h3 className="font-game text-3xl font-black uppercase leading-tight text-white mb-6">
               Let&apos;s Build Something
             </h3>
             <p className="text-white/85 text-lg mb-10 leading-relaxed">
@@ -60,7 +61,7 @@ export default function Footer() {
           <motion.div
             initial={{ opacity: 0, x: 30 }}
             whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
+            viewport={REVEAL_VIEWPORT}
             className="lg:pt-10"
           >
             <div className="space-y-12">
@@ -69,7 +70,7 @@ export default function Footer() {
                   <Mail height="24" width="24" />
                 </div>
                 <div>
-                  <h4 className="text-white font-bold text-lg mb-1 tracking-tight">
+                  <h4 className="font-game-body text-white font-bold text-xl mb-1 tracking-wide">
                     Email
                   </h4>
                   <p className="text-white/70 text-lg font-medium">
@@ -83,7 +84,7 @@ export default function Footer() {
                   <Phone height="24" width="24" />
                 </div>
                 <div>
-                  <h4 className="text-white font-bold text-lg mb-1 tracking-tight">
+                  <h4 className="font-game-body text-white font-bold text-xl mb-1 tracking-wide">
                     Phone
                   </h4>
                   <p className="text-white/70 text-lg font-medium">
@@ -97,7 +98,7 @@ export default function Footer() {
                   <Location height="24" width="24" />
                 </div>
                 <div>
-                  <h4 className="text-white font-bold text-lg mb-1 tracking-tight">
+                  <h4 className="font-game-body text-white font-bold text-xl mb-1 tracking-wide">
                     Location
                   </h4>
                   <p className="text-white/70 text-lg font-medium">

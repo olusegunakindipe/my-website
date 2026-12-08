@@ -1,6 +1,7 @@
 "use client";
 import { motion } from "framer-motion";
 import Socials from "../components/social-icons/Socials";
+import { REVEAL_VIEWPORT } from "@/lib/motion";
 
 const floatingNodes = [
   { top: "28%", left: "71%" },
@@ -22,20 +23,22 @@ const About = () => {
           <motion.div
             initial={{ opacity: 0, scale: 0.9 }}
             whileInView={{ opacity: 1, scale: 1 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.8 }}
+            viewport={REVEAL_VIEWPORT}
+            transition={{ duration: 0.5 }}
             className="mb-12"
           >
-            <h2 className="text-blue-400 font-medium mb-4 uppercase tracking-[0.3em] text-xs">
+            <h2 className="font-game-body text-blue-400 font-semibold mb-4 uppercase tracking-[0.3em] text-sm">
               AI-Native Engineering
             </h2>
-            <h3 className="text-4xl lg:text-7xl font-black text-white mb-8 tracking-tighter leading-[0.95]">
+            <h3 className="font-game text-4xl lg:text-6xl font-black uppercase text-white mb-8 leading-[1.05]">
               System <br />
-              <span className="text-blue-600">Architect.</span>
+              <span className="text-blue-500 [text-shadow:0_0_24px_rgba(59,130,246,0.65)]">
+                Architect.
+              </span>
             </h3>
             <p className="text-white/85 text-xl leading-relaxed max-w-3xl mx-auto font-medium">
-              Software Engineer building high-performance, AI-powered digital
-              solutions across the UK, China, and Hong Kong.
+              UK-based Full Stack Engineer with 6+ years building scalable,
+              high-performance web applications deployed on AWS and GCP.
             </p>
           </motion.div>
 
@@ -43,12 +46,12 @@ const About = () => {
           <motion.div
             initial={{ opacity: 0, scale: 0.9 }}
             whileInView={{ opacity: 1, scale: 1 }}
-            viewport={{ once: true }}
-            transition={{ duration: 1.2, ease: "easeOut" }}
+            viewport={REVEAL_VIEWPORT}
+            transition={{ duration: 0.7, ease: "easeOut" }}
             className="relative w-full max-w-[500px] h-[400px] flex items-center justify-center group"
           >
             {/* The Background Core Glow */}
-            <div className="absolute w-64 h-64 bg-blue-600/10 rounded-full blur-[100px] animate-pulse" />
+            <div className="absolute w-64 h-64 glow-blue-10 animate-pulse" />
 
             {/* 3D Logic Core Visualization */}
             <div className="relative w-72 h-72 perspective-1000">
@@ -59,7 +62,7 @@ const About = () => {
                   rotateX: [0, 10, -10, 0],
                 }}
                 transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
-                className="absolute inset-0 border border-blue-500/20 rounded-full flex items-center justify-center p-8 backdrop-blur-3xl shadow-[0_0_50px_rgba(37,99,235,0.1)]"
+                className="absolute inset-0 border border-blue-500/20 rounded-full flex items-center justify-center p-8 shadow-[0_0_50px_rgba(37,99,235,0.1)]"
               >
                 <div className="w-full h-full border border-white/5 rounded-full animate-spin-slow opacity-30" />
               </motion.div>
@@ -101,7 +104,7 @@ const About = () => {
               {/* Center Logo/Icon */}
               <div className="absolute inset-0 flex items-center justify-center">
                 <div className="w-16 h-16 bg-blue-600/10 rounded-2xl flex items-center justify-center border border-blue-500/30 backdrop-blur-md group-hover:scale-110 transition-transform duration-500">
-                  <div className="text-blue-400 font-black text-2xl tracking-tighter">
+                  <div className="font-game text-blue-400 font-black text-xl">
                     SA
                   </div>
                 </div>
@@ -138,18 +141,19 @@ const About = () => {
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
+            viewport={REVEAL_VIEWPORT}
             className="mt-16 max-w-5xl grid md:grid-cols-2 gap-12 text-left"
           >
             <div className="space-y-6 text-white/85 text-lg leading-relaxed">
               <p>
                 Currently a{" "}
                 <span className="text-white font-bold">
-                  Software Engineer at Keystone Group
+                  Full Stack Engineer at Keystone Education Group
                 </span>
-                , I lead the technical evolution of global platforms with an
-                AI-first mindset. I specialize in architecting accessible,
-                high-performance web applications that consistently hit{" "}
+                , I lead full-stack development of a global ed-tech platform
+                with an AI-first mindset. I specialize in architecting
+                accessible, high-performance web applications that consistently
+                hit{" "}
                 <span className="text-blue-400">
                   &quot;Good&quot; Core Web Vitals
                 </span>{" "}
@@ -157,8 +161,10 @@ const About = () => {
                 users.
               </p>
               <p>
-                My background spans the full engineering lifecycle, from
-                designing complex{" "}
+                I work across the whole stack, from React, Next.js, and
+                TypeScript to Node.js and{" "}
+                <span className="text-white">Python (FastAPI)</span>, designing
+                complex{" "}
                 <span className="text-white">
                   Sanity CMS schemas with GraphQL/GROQ
                 </span>{" "}
@@ -169,8 +175,8 @@ const About = () => {
                 </span>
                 , and engineering automated CI/CD pipelines via{" "}
                 <span className="text-white">GitHub Actions</span> for
-                zero-downtime production deployments on GCP, Vercel, and AWS
-                Amplify.
+                zero-downtime production deployments on Vercel and GCP Cloud
+                Run.
               </p>
             </div>
 
@@ -180,9 +186,10 @@ const About = () => {
                 <span className="text-blue-400 font-bold">
                   AI-Assisted Development
                 </span>
-                , leveraging tools like Cursor and Copilot to sharpen code
-                quality, accelerate feature delivery, and mentor engineering
-                teams through high-standard code reviews.
+                , using Claude, Cursor, and Copilot with clear guardrails
+                (mandatory code review, automated tests, and security checks) to
+                ship faster without compromising quality, and I mentor engineers
+                through structured code reviews.
               </p>
               <p>
                 With a{" "}
